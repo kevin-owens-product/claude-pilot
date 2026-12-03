@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=84.1.0"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
@@ -16,7 +16,7 @@ dependencies = [
     "platformdirs>=4.3.6",
     "cryptography>=44.0.0",
     "Cython>=3.0.0",
-    "setuptools>=61.0",
+    "setuptools>=84.1.0",
 ]
 
 [dependency-groups]
